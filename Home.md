@@ -2,11 +2,11 @@
   <br>
   <br>
   <br>
-  Speech Detector of Male to Female using Cepstral Analysis
+  Speech Detector of Male to Female
   <br>
 </h1>
 
-<h4 align="center">by Generating Mel Frequency Cepstrum Coefficients</h4>
+<h4 align="center">by Cepstral Analysis
 
 <p align="center">
 <a href="">John Francis T. Olivo</a> · <a href="">Ian Jay Brinosa</a> · <a href="">Ariel S. Conde</a> · <a href="">Shaira Anne Marie P. Rudas</a>
@@ -22,27 +22,33 @@
 <br>
 The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, is framed. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
 
-<a href="https://github.com/DSAP1718/dsap1718_group4_proj"><im
+![0_0](./main.PNG)
 <br>
-####2.
+
+2.
 ![1_0](./img/1_0.PNG)
 <br>
-####3.
+
+3.
 ![2_1](./img/2_1.PNG)
 ![2_1](./img/2_2.PNG)
 <br>
-####4.
+
+4.
 ![3_1](./img/3_1.PNG)
 ![3_2](./img/3_2.PNG)
 <br>
-####5.
+
+5.
 ![4_1](./img/4_1.PNG)
 ![4_2](./img/4_2.PNG)
 <br>
+
 6.
 ![5_1](./img/5_1.PNG)
 ![5_2](./img/5_2.PNG)
 <br>
+
 7.
 ![6_1](./img/6_1.PNG)
 ![6_2](./img/6_2.PNG)
