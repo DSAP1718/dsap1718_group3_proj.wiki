@@ -1,19 +1,48 @@
-# *Speech Detector of Male to Female using Cepstral Analysis*
+<h1 align="center">
+  <br>
+  <br>
+  <br>
+  Speech Detector of Male to Female using Cepstral Analysis
+  <br>
+</h1>
 
-This project is for identifying the speaker's gender in the recorded audio file. This utilizes Excel VBA and MATLAB 
-as the key tools in the development of the system. The main technique emploted in this project is Cepstral Analysis 
-which separate the speech into its source and system components without any a priori knowledge about source and / 
-or system (http://iitg.vlab.co.in/?sub=59&brch=164&sim=615&cnt=1)
+<h4 align="center">by Generating Mel Frequency Cepstrum Coefficients</h4>
 
-## Instructions
-#### 1. Open MATLAB and run `main.m` file
-![](C:\Users\olivo\Desktop)
+<p align="center">
+<a href="">John Francis T. Olivo</a> · <a href="">Ian Jay Brinosa</a> · <a href="">Ariel S. Conde</a> · <a href="">Shaira Anne Marie P. Rudas</a>
+<br>
+<a href="">Angelo F. Fiestada</a> · <a href="">Paul Vincent D.L. Sablan</a> · <a href="">Brian Daniel Tiongco</a> 
+<br>
+</p>
+<br>
 
-Matlab will write the signal data to the `CepstrumProject.xlsm` Excel file.
-On the Current Folder pane, right-click on `CepstrumPronject.xlsm` and click 'Open Outside MATLAB`
+<h2>How to Use</h2>
 
-##### In the Excel file
-### 2. Click on the Button `Frame Signal` to divide the signal into frames with the following specifications:
-Sampling rate: 8KHz
-Frame Size: 20ms
-Frame Step: 10ms
+1. The system starts by initially recording a continuous signal using MATLAB for a maximum of five seconds. After recording, the signal is them saved to an excel file.
+<br>
+The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, is framed. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
+
+<a href="https://github.com/DSAP1718/dsap1718_group4_proj"><im
+<br>
+####2.
+![1_0](./img/1_0.PNG)
+<br>
+####3.
+![2_1](./img/2_1.PNG)
+![2_1](./img/2_2.PNG)
+<br>
+####4.
+![3_1](./img/3_1.PNG)
+![3_2](./img/3_2.PNG)
+<br>
+####5.
+![4_1](./img/4_1.PNG)
+![4_2](./img/4_2.PNG)
+<br>
+6.
+![5_1](./img/5_1.PNG)
+![5_2](./img/5_2.PNG)
+<br>
+7.
+![6_1](./img/6_1.PNG)
+![6_2](./img/6_2.PNG)
