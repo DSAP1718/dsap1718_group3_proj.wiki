@@ -20,13 +20,12 @@
 
 1. The system starts by initially recording a continuous signal using MATLAB for a maximum of five seconds. After recording, the signal is them saved to an excel file.
 <br>
-The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, is framed. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
-
-![0_0](./main.PNG)
+![0_0](https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/main.PNG)
 <br>
 
-2.
-![1_0](./img/1_0.PNG)
+2. The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, is framed. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
+<br>
+![0_0](https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/signal.PNG)
 <br>
 
 3.
