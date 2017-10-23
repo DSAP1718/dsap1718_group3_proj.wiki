@@ -17,37 +17,66 @@
 <br>
 
 <h2>How to Use</h2>
-
-1. The system starts by initially recording a continuous signal using MATLAB for a maximum of five seconds. After recording, the signal is them saved to an excel file.
+<hr>
+1. The system starts by initially <strong>recording a continuous signal </strong>using MATLAB for a maximum of five seconds. After recording, the signal is them saved to an excel file.
 <br>
-![0_0](https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/main.PNG)
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/main.PNG">
 <br>
-
-2. The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, is framed. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
 <br>
-![0_0](https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/signal.PNG)
+<hr>
+2. The signal data, using a 8KHz sampling rate, frame size of 20ms, and frame step of 10ms, undergoes <strong>signal framing</strong>. The result is a signal that is divided into 498 frames, each consisting of 160 samples.
 <br>
-
-3.
-![2_1](./img/2_1.PNG)
-![2_1](./img/2_2.PNG)
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/signal.PNG">
 <br>
-
-4.
-![3_1](./img/3_1.PNG)
-![3_2](./img/3_2.PNG)
 <br>
-
-5.
-![4_1](./img/4_1.PNG)
-![4_2](./img/4_2.PNG)
+<hr>
+3. After framing, the each frame undergoes the following process: a) zero padding, b) Fast Fourier Transform, c) Power Spectrum, d) Log of Power Spectrum, e) Inverse Fast Fourier Transform, and f) High-Time Liftering, which are essentially the processes in Cepstral Analysis.
 <br>
-
-6.
-![5_1](./img/5_1.PNG)
-![5_2](./img/5_2.PNG)
 <br>
-
-7.
-![6_1](./img/6_1.PNG)
-![6_2](./img/6_2.PNG)
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/steps.PNG">
+<br>
+<br>
+<hr>
+4. <strong>Fast Fourier Analysis </strong>of each frame. The zero padding is done on every frame to turn each
+frame into having 256 samples which is a base 2 number (i.e. log base 2 of 256 = 8). This is important in the process of Fast Fourier Transform, specifically a <strong>Radix-2 Decimation in Time (DIT) FFT</strong>
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/fft.PNG">
+<br>
+<br>
+<hr>
+5. After getting the FFT of each frame, the FFT results are squared to get the <strong>Power Spectrum</strong>
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/ps.PNG">
+<br>
+<br>
+<hr>
+6. The resulting square outputs are processed to get the <strong>logarithm of power spectrum </strong>
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/log.PNG">
+<br>
+<br>
+<hr>
+7. The log of the power spectrum then is processed in an <strong>Inverse Fast Fourier Transform. </strong> The results are the <strong>Cepstral Coefficients.</strong>
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/ifft.PNG">
+<br>
+<br>
+<hr>
+8. The output cepstral coefficients are applied <strong>High-Time Liftering</strong> then mode is applied to the results to identify the gender of the speaker
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/lift.PNG">
+<br>
+<br>
+<hr>
+8. Sample presentation of the identified gender of the speaker in the input audio
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/res.PNG">
+<br>
+<br>
+<hr>
