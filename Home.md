@@ -83,3 +83,10 @@ frame into having 256 samples which is a base 2 number (i.e. log base 2 of 256 =
 <br>
 <br>
 <hr>
+9. Go to the last sheet to view the waveform. Choose a specific frame (i.e. frame 0 - 255) and click button "Waveform"
+<br>
+<br>
+<img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/Raw/WaveformView.PNG">
+<br>
+<br>
+<hr>
