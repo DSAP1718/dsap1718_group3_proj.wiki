@@ -20,9 +20,9 @@
 <hr>
 1. The system starts by initially <strong>recording a continuous signal </strong>using MATLAB for a maximum of five seconds. After recording, the signal is them saved to an excel file.
 <br>
-a. Open MATLAB
-b. Go to project directory
-c. Run 'main' to start recording
+a. Open MATLAB <br>
+b. Go to project directory <br>
+c. Run 'main' to start recording <br> <br>
 <img src="https://github.com/DSAP1718/dsap1718_group3_proj/blob/master/Raw/main.PNG">
 <br>
 <br>
